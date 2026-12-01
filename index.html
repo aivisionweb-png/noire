@@ -835,6 +835,14 @@ body{overflow-x:hidden}
 .ks-glow:hover{filter:saturate(1.35) brightness(1.06)}
 @keyframes ksSpin{to{transform:rotate(360deg)}}@keyframes ksFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
 @media(prefers-reduced-motion:reduce){.ks-reveal,.ks-tilt,.ks-float{animation:none!important;transition:none!important;opacity:1!important;transform:none!important;filter:none!important}}
+</style><style id="ks-photo-lower">
+/* PHOTO DIRECTION — imagery sits lower, typography owns the first impression */
+.hero{display:block;min-height:118vh;background:#11100e}
+.hero-left{min-height:58vh;padding-top:150px;padding-bottom:70px;display:flex;align-items:flex-start}
+.hero-right{position:absolute;left:7vw;right:7vw;bottom:0;height:55vh;background-position:center 30%;border-top:1px solid rgba(255,255,255,.12)}
+.hero-right:after{content:"NOIRÉ / VISUAL STUDY";position:absolute;right:22px;bottom:18px;font-size:9px;letter-spacing:3px;color:#aaa196}
+.hero-season{z-index:5;bottom:18px}
+@media(max-width:800px){.hero{min-height:115vh}.hero-left{min-height:58vh;padding:120px 7vw 40px}.hero-right{left:0;right:0;height:45vh}.hero-season{display:none}}
 </style></head>
 
 <body>
