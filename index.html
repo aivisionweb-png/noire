@@ -870,7 +870,12 @@ body{font-family:var(--sans);background:var(--black);color:var(--paper)}
 .gallery-section{padding:15vw 7vw}.gallery-photo{filter:grayscale(.65);transition:filter .5s}.gallery-photo:hover{filter:grayscale(0)}
 footer{border-top:1px solid var(--line)}
 @media(max-width:800px){.hero{display:block;min-height:110vh}.hero-left{min-height:62vh;padding:120px 7vw 45px}.hero-right{position:absolute;left:0;right:0;bottom:0;height:45vh;border:0}.intro{grid-template-columns:1fr;gap:45px}.products{grid-template-columns:1fr}.product-image{height:70vh}}
-</style></head>
+</style><style id="ks-visibility-fix">
+/* FINAL VISIBILITY FIX — content must never depend on a missing reveal observer */
+.reveal{opacity:1!important;transform:none!important;filter:none!important;visibility:visible!important}
+@media(max-width:800px){.reveal{opacity:1!important;transform:none!important;filter:none!important}}
+</style>
+</head>
 
 <body>
 
